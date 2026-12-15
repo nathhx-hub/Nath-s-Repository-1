@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AERODOMINGO</title>
+
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        h1, h2 {
+            color: rgb(185, 180, 68);
+        }
+
+        body, h3 {
+            color: rgb(34, 35, 111);
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <h1 id="titulo">AERODOMINGO</h1>
+        <h3>¡TU PRÓXIMO DESTINO EMPIEZA HOY!<br></h3>
+        
+        <div>
+            <a href="#vuelos">Vuelos y rutas</a> |
+            <a href="#reserva">Reservar vuelo</a> |
+            <a href="#info">Nuestros aviones</a>
+        </div>
+    <hr>
+    </header>
+
+    <section id="vuelos">
+        <h2>VUELOS Y RUTAS</h2>
+        <h3>Consulta nuestras salidas programadas y tarifas.</h3>
+
+        <table style="width: 500px;">
+            <thead>
+                <tr>
+                    <th>Ruta</th>
+                    <th>Salida</th>
+                    <th>Tarifa</th>
+                </tr>
+            </thead>
+
+            <tbody> 
+                <tr>
+                    <td>Santo Domingo -> Alemania</td>
+                    <td>08:00 AM</td>
+                    <td>$500</td>
+                </tr>
+                <tr>
+                    <td>Santiago -> New York</td>
+                    <td>11:30 AM</td>
+                    <td>$290</td>
+                </tr>
+                <tr>
+                    <td>Punta Cana -> Madrid</td>
+                    <td>06:15 PM</td>
+                    <td>$480</td>
+                </tr>
+                <tr>
+                    <td>Santo Domingo -> Colombia</td>
+                    <td>02:30 PM</td>
+                    <td>$350</td>
+                </tr>
+                <tr>
+                    <td>Santiago -> Miami</td>
+                    <td>01:20 AM</td>
+                    <td>$240</td>
+                </tr>
+        </tbody>
+        </table>
+
+        <h3>Destinos destacados</h3>
+        <ul>
+            <li>Colombia</li>
+            <li>New York</li>
+            <li>Madrid</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="reserva">
+        <h2>RESERVAR VUELO</h2>
+        <h3>Completa tus datos para solicitar tu espacio.</h3>
+
+        <form action="/formulario" method="POST">
+            <label for="nombre">Nombre completo</label><br>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre"><br><br>
+
+            <label for="correo">Correo electrónico</label><br>
+            <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com"><br><br>
+
+            <label for="comentarios">Solicitud especial</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="40" placeholder="Ejemplo: Asiento de ventana,..."></textarea><br><br>
+
+            <button type="submit">Enviar solicitud</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </section>
+
+    <hr>
+    
+    <section id="info">
+        <h2>NUESTROS AVIONES</h2>
+        <h3>Conoce los aviones con los que operamos nuestras rutas.</h3>
+
+        <article class="avion">
+            <h3>BOEING 737</h3>
+            <p>Ideal para vuelos cortos y regionales.</p>
+            <img src="images/boeing737.jpg" width="200">
+            <p>Capacidad para 160 pasajeros y cabina cómoda para viajes directos desde Santiago y Santo Domingo.</p>
+        </article>
+
+        <article class="avion">
+            <h3>AIRBUS A330</h3>
+            <p>Nuestro avión principal para rutas largas.</p>
+            <img src="images/A330Airbus.jpg" width="200">
+            <p>Equipado para cruzar el Atlántico hacia Madrid y Alemania con mayor espacio.</p>
+        </article>
+    </section>
+
+    <hr>
+
+    <footer>
+        <a href="#titulo">Ir arriba</a> |
+        <a href="mailto:contacto@aerodomingo.com">Contáctanos por correo</a>
+        <p>Copyright 2026 - AERODOMINGO</p>
+    </footer>
+</body>
+</html>
